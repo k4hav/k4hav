@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "k4hav",
-  "seed": "#FF5CA8",
+  "seed": "#5C7CFF",
   "seedFromAvatar": false,
-  "scheme": "monochrome",
+  "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
   "order": [
