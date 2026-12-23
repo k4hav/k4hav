@@ -10,14 +10,15 @@
     "hero",
     "socials",
     "about",
+    "wave",
     "stack",
     "projects",
     "stats",
     "streak",
-    "wave",
     "buttons"
   ],
   "hidden": [
+    "streak",
     "about",
     "buttons"
   ],
@@ -151,7 +152,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": true
+    "showLanguages": false
   },
   "streak": {
     "title": "Streak",
