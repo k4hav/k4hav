@@ -1,0 +1,404 @@
+{
+ "key": "74188699",
+ "stars": 11,
+ "contributions": 633,
+ "repos": 14,
+ "followers": 8,
+ "languages": [
+  [
+   "HTML",
+   9486274
+  ],
+  [
+   "JavaScript",
+   98078
+  ],
+  [
+   "TypeScript",
+   30629
+  ],
+  [
+   "CSS",
+   17280
+  ],
+  [
+   "C++",
+   9096
+  ],
+  [
+   "Python",
+   4887
+  ],
+  [
+   "CMake",
+   362
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 18,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 11,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 23,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 5,
+  "longest": 5
+ },
+ "pins": [
+  {
+   "name": "asciiplay",
+   "url": "https://github.com/k4hav/asciiplay",
+   "text": "Convert any video into colorful ASCII art with original audio. Built with C++, OpenCV and FFmpeg.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "ascii-art",
+    "cmake",
+    "cpp",
+    "ffmpeg",
+    "opencv"
+   ]
+  },
+  {
+   "name": "study-trackerr",
+   "url": "https://github.com/k4hav/study-trackerr",
+   "text": "📚 Study tracker for Class 10, 11 & 12 and Graduation , B.tech, BCA, BSc, B.com ,BA,BBA  students with AI doubt solver (Batman AI). Track everythings subject, semister, progress. No signing & installation needed!",
+   "fork": true,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Gita",
+   "url": "https://github.com/k4hav/Gita",
+   "text": "A calm, modern reading site for the Bhagavad Gita: all 18 chapters and 701 shlokas, in sequence, with the meaning and a detailed explanation for every verse. Built with a liquid-glass look, soft animations and a reading-first layout, so anyone can read it comfortably on phone or desktop",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "bhagavad-gita",
+    "gita",
+    "hinduism",
+    "spritual"
+   ]
+  },
+  {
+   "name": "notes",
+   "url": "https://github.com/k4hav/notes",
+   "text": "Free, simple B.Tech courses with animated diagrams and practice questions: OOPs, DSA, OS, Digital Electronics and Universal Human Values.",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": [
+    "btech",
+    "digital-electronics",
+    "dsa",
+    "html",
+    "oops-in-java",
+    "operating-system",
+    "study-notes",
+    "uhv"
+   ]
+  },
+  {
+   "name": "phone-alarm-detector",
+   "url": "https://github.com/k4hav/phone-alarm-detector",
+   "text": "Webcam-based phone detection alarm system for Linux and Windows using OpenCV.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Pixel-Perfect",
+   "url": "https://github.com/k4hav/Pixel-Perfect",
+   "text": "⚡ Premium browser-based image optimizer — Compress, Resize, Convert, Adjust & Transform images locally. No uploads. Built with Next.js 15 + Liquid Glass UI.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "browser-based",
+    "image",
+    "image-optimizer",
+    "imagecompress",
+    "imagecompression",
+    "imagecompressor",
+    "imageresizer",
+    "jpg",
+    "liquid-glass",
+    "imageformatconverter"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "phone-alarm-detector",
+   "url": "https://github.com/k4hav/phone-alarm-detector",
+   "text": "Webcam-based phone detection alarm system for Linux and Windows using OpenCV.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "notes",
+   "url": "https://github.com/k4hav/notes",
+   "text": "Free, simple B.Tech courses with animated diagrams and practice questions: OOPs, DSA, OS, Digital Electronics and Universal Human Values.",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": [
+    "btech",
+    "digital-electronics",
+    "dsa",
+    "html",
+    "oops-in-java",
+    "operating-system",
+    "study-notes",
+    "uhv"
+   ]
+  },
+  {
+   "name": "study-trackerr",
+   "url": "https://github.com/k4hav/study-trackerr",
+   "text": "📚 Study tracker for Class 10, 11 & 12 and Graduation , B.tech, BCA, BSc, B.com ,BA,BBA  students with AI doubt solver (Batman AI). Track everythings subject, semister, progress. No signing & installation needed!",
+   "fork": true,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "asciiplay",
+   "url": "https://github.com/k4hav/asciiplay",
+   "text": "Convert any video into colorful ASCII art with original audio. Built with C++, OpenCV and FFmpeg.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "ascii-art",
+    "cmake",
+    "cpp",
+    "ffmpeg",
+    "opencv"
+   ]
+  },
+  {
+   "name": "Gita",
+   "url": "https://github.com/k4hav/Gita",
+   "text": "A calm, modern reading site for the Bhagavad Gita: all 18 chapters and 701 shlokas, in sequence, with the meaning and a detailed explanation for every verse. Built with a liquid-glass look, soft animations and a reading-first layout, so anyone can read it comfortably on phone or desktop",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "bhagavad-gita",
+    "gita",
+    "hinduism",
+    "spritual"
+   ]
+  },
+  {
+   "name": "splitsave",
+   "url": "https://github.com/k4hav/splitsave",
+   "text": "Split a large UPI payment into smaller QR codes and stay under the limit where the 0.4% charge applies. Built with Next.js, TypeScript and Framer Motion.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "qr-code-generator",
+    "split-payment",
+    "upi",
+    "upi-payment",
+    "upi-payments",
+    "upi-qr-code",
+    "upispilt"
+   ]
+  },
+  {
+   "name": "Independence",
+   "url": "https://github.com/k4hav/Independence",
+   "text": "A single-page tribute site built for India's 80th year of independence",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Kabinate",
+   "url": "https://github.com/k4hav/Kabinate",
+   "text": "A fully-featured chess game built with vanilla HTML, CSS & JS — complete rules engine, timed clocks, and synthesized sound effects. No frameworks, no dependencies.",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "chess",
+    "game"
+   ]
+  },
+  {
+   "name": "Pixel-Perfect",
+   "url": "https://github.com/k4hav/Pixel-Perfect",
+   "text": "⚡ Premium browser-based image optimizer — Compress, Resize, Convert, Adjust & Transform images locally. No uploads. Built with Next.js 15 + Liquid Glass UI.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "browser-based",
+    "image",
+    "image-optimizer",
+    "imagecompress",
+    "imagecompression",
+    "imagecompressor",
+    "imageresizer",
+    "jpg",
+    "liquid-glass",
+    "imageformatconverter"
+   ]
+  },
+  {
+   "name": "k4hav",
+   "url": "https://github.com/k4hav/k4hav",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ii-p3drovfx",
+   "url": "https://github.com/k4hav/ii-p3drovfx",
+   "text": "a material 3 expressive shell for hyprland based on illogical-impulse",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "rustyfiles",
+   "url": "https://github.com/k4hav/rustyfiles",
+   "text": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Explore",
+   "url": "https://github.com/k4hav/Explore",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "komeback",
+   "url": "https://github.com/k4hav/komeback",
+   "text": "A year-long habit tracker, daily timetable and progress dashboard — single-file, no backend, all data stays in your browser.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "comeback",
+    "habit-tracker",
+    "habit-tracking",
+    "traker"
+   ]
+  }
+ ]
+}
