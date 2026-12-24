@@ -95,10 +95,6 @@
             "label": "CSS"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
-          },
-          {
             "icon": "brand:rust",
             "label": "Rust"
           }
