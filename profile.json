@@ -130,10 +130,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "notes",
+      "rustyfiles",
       "asciiplay",
       "Gita",
-      "Pixel-Perfect"
+      "notes"
     ],
     "overrides": {
       "asciiplay": {

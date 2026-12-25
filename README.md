@@ -8,9 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/k4hav/notes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-notes-dark.svg"><img src="assets/project-notes-light.svg" width="49%" alt="notes"></picture></a>&nbsp;<a href="https://github.com/k4hav/asciiplay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-asciiplay-dark.svg"><img src="assets/project-asciiplay-light.svg" width="49%" alt="asciiplay"></picture></a>
+<a href="https://github.com/k4hav/rustyfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rustyfiles-dark.svg"><img src="assets/project-rustyfiles-light.svg" width="49%" alt="rustyfiles"></picture></a>&nbsp;<a href="https://github.com/k4hav/asciiplay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-asciiplay-dark.svg"><img src="assets/project-asciiplay-light.svg" width="49%" alt="asciiplay"></picture></a>
 
-<a href="https://github.com/k4hav/Gita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gita-dark.svg"><img src="assets/project-gita-light.svg" width="49%" alt="Gita"></picture></a>&nbsp;<a href="https://github.com/k4hav/Pixel-Perfect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pixel-perfect-dark.svg"><img src="assets/project-pixel-perfect-light.svg" width="49%" alt="Pixel-Perfect"></picture></a>
+<a href="https://github.com/k4hav/Gita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gita-dark.svg"><img src="assets/project-gita-light.svg" width="49%" alt="Gita"></picture></a>&nbsp;<a href="https://github.com/k4hav/notes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-notes-dark.svg"><img src="assets/project-notes-light.svg" width="49%" alt="notes"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
