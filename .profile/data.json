@@ -1,7 +1,7 @@
 {
- "key": "a24dcbd8",
+ "key": "b530bd41",
  "stars": 11,
- "contributions": 649,
+ "contributions": 654,
  "repos": 15,
  "followers": 8,
  "languages": [
@@ -133,15 +133,19 @@
    {
     "c": 3,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 6,
-  "longest": 6
+  "current": 7,
+  "longest": 7
  },
  "pins": [
   {
