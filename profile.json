@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "k4hav",
-  "seed": "#5C7CFF",
+  "seed": "#B36CFF",
   "seedFromAvatar": false,
-  "scheme": "fidelity",
+  "scheme": "vibrant",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -58,7 +58,7 @@
       },
       {
         "icon": "brand:linux",
-        "label": "Open Source Contributor"
+        "label": "Linux Enthusiast"
       }
     ]
   },
