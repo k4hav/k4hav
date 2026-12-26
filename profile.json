@@ -10,16 +10,14 @@
     "hero",
     "socials",
     "about",
-    "wave",
     "stack",
     "projects",
     "stats",
     "streak",
+    "wave",
     "buttons"
   ],
   "hidden": [
-    "streak",
-    "about",
     "buttons"
   ],
   "hero": {
@@ -51,16 +49,16 @@
     "title": "About me",
     "items": [
       {
-        "icon": "person",
-        "label": "Developer and designer"
+        "icon": "merge",
+        "label": "Open Source Contributor"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
+        "label": "Web Developer & Designer"
       },
       {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "icon": "brand:linux",
+        "label": "Open Source Contributor"
       }
     ]
   },
