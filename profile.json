@@ -23,7 +23,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Keshav",
-    "subtitle": "CS Student at GEC Jehanabad",
+    "subtitle": "CS Student ",
     "typing": true,
     "avatarShape": "soft",
     "chips": [
