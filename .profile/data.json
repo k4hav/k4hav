@@ -1,8 +1,8 @@
 {
- "key": "298b3608",
- "stars": 11,
- "contributions": 685,
- "repos": 15,
+ "key": "8a4f3460",
+ "stars": 12,
+ "contributions": 687,
+ "repos": 16,
  "followers": 8,
  "languages": [
   [
@@ -30,8 +30,8 @@
    4887
   ],
   [
-   "CMake",
-   362
+   "Rust",
+   3055
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 4,
     "day": 28,
     "today": true
    },
@@ -253,6 +253,15 @@
    "fork": true,
    "stars": 2,
    "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "kev",
+   "url": "https://github.com/k4hav/kev",
+   "text": "A lightweight, fast, privacy-focused cross-platform browser built with Rust, designed for minimal RAM usage, built-in ad blocking, and offline browsing.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
    "topics": []
   },
   {
