@@ -1,7 +1,7 @@
 {
- "key": "8a4f3460",
+ "key": "7a89b3df",
  "stars": 12,
- "contributions": 687,
+ "contributions": 694,
  "repos": 16,
  "followers": 8,
  "languages": [
@@ -118,9 +118,13 @@
    {
     "c": 4,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,10 +132,19 @@
   ]
  ],
  "streak": {
-  "current": 10,
-  "longest": 10
+  "current": 11,
+  "longest": 11
  },
  "pins": [
+  {
+   "name": "kev",
+   "url": "https://github.com/k4hav/kev",
+   "text": "A lightweight, fast, privacy-focused cross-platform browser built with Rust, designed for minimal RAM usage, built-in ad blocking, and offline browsing.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "asciiplay",
    "url": "https://github.com/k4hav/asciiplay",
@@ -187,15 +200,6 @@
     "study-notes",
     "uhv"
    ]
-  },
-  {
-   "name": "phone-alarm-detector",
-   "url": "https://github.com/k4hav/phone-alarm-detector",
-   "text": "Webcam-based phone detection alarm system for Linux and Windows using OpenCV.",
-   "fork": false,
-   "stars": 3,
-   "language": "Python",
-   "topics": []
   },
   {
    "name": "Pixel-Perfect",
