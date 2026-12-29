@@ -1,21 +1,17 @@
 {
- "key": "47e0543",
- "stars": 12,
+ "key": "5c30ced7",
+ "stars": 11,
  "contributions": 701,
- "repos": 16,
+ "repos": 15,
  "followers": 8,
  "languages": [
   [
    "HTML",
-   9491287
-  ],
-  [
-   "Rust",
-   100811
+   9486274
   ],
   [
    "JavaScript",
-   100006
+   98078
   ],
   [
    "TypeScript",
@@ -32,6 +28,10 @@
   [
    "Python",
    4887
+  ],
+  [
+   "CMake",
+   362
   ]
  ],
  "days": [
@@ -137,15 +137,6 @@
  },
  "pins": [
   {
-   "name": "kev",
-   "url": "https://github.com/k4hav/kev",
-   "text": "A lightweight, fast, privacy-focused cross-platform browser built with Rust, designed for minimal RAM usage, built-in ad blocking, and offline browsing.",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
-   "topics": []
-  },
-  {
    "name": "asciiplay",
    "url": "https://github.com/k4hav/asciiplay",
    "text": "Convert any video into colorful ASCII art with original audio. Built with C++, OpenCV and FFmpeg.",
@@ -220,6 +211,15 @@
     "liquid-glass",
     "imageformatconverter"
    ]
+  },
+  {
+   "name": "rustyfiles",
+   "url": "https://github.com/k4hav/rustyfiles",
+   "text": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
   }
  ],
  "all": [
@@ -257,15 +257,6 @@
    "fork": true,
    "stars": 2,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "kev",
-   "url": "https://github.com/k4hav/kev",
-   "text": "A lightweight, fast, privacy-focused cross-platform browser built with Rust, designed for minimal RAM usage, built-in ad blocking, and offline browsing.",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
    "topics": []
   },
   {
