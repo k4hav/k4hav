@@ -1,17 +1,21 @@
 {
- "key": "d5b06c4f",
- "stars": 11,
- "contributions": 703,
- "repos": 15,
+ "key": "d9c36455",
+ "stars": 12,
+ "contributions": 709,
+ "repos": 16,
  "followers": 8,
  "languages": [
   [
    "HTML",
-   9486274
+   9493457
+  ],
+  [
+   "Rust",
+   179071
   ],
   [
    "JavaScript",
-   98078
+   100006
   ],
   [
    "TypeScript",
@@ -28,10 +32,6 @@
   [
    "Python",
    4887
-  ],
-  [
-   "CMake",
-   362
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 8,
     "day": 30,
     "today": true
    },
@@ -141,27 +141,21 @@
  },
  "pins": [
   {
-   "name": "asciiplay",
-   "url": "https://github.com/k4hav/asciiplay",
-   "text": "Convert any video into colorful ASCII art with original audio. Built with C++, OpenCV and FFmpeg.",
+   "name": "kev",
+   "url": "https://github.com/k4hav/kev",
+   "text": "A lightweight, fast, privacy-focused cross-platform browser built with Rust, designed for minimal RAM usage, built-in ad blocking, and offline browsing.",
    "fork": false,
    "stars": 1,
-   "language": "C++",
-   "topics": [
-    "ascii-art",
-    "cmake",
-    "cpp",
-    "ffmpeg",
-    "opencv"
-   ]
+   "language": "Rust",
+   "topics": []
   },
   {
-   "name": "study-trackerr",
-   "url": "https://github.com/k4hav/study-trackerr",
-   "text": "📚 Study tracker for Class 10, 11 & 12 and Graduation , B.tech, BCA, BSc, B.com ,BA,BBA  students with AI doubt solver (Batman AI). Track everythings subject, semister, progress. No signing & installation needed!",
+   "name": "rustyfiles",
+   "url": "https://github.com/k4hav/rustyfiles",
+   "text": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
    "fork": true,
-   "stars": 2,
-   "language": "HTML",
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
@@ -195,35 +189,6 @@
     "study-notes",
     "uhv"
    ]
-  },
-  {
-   "name": "Pixel-Perfect",
-   "url": "https://github.com/k4hav/Pixel-Perfect",
-   "text": "⚡ Premium browser-based image optimizer — Compress, Resize, Convert, Adjust & Transform images locally. No uploads. Built with Next.js 15 + Liquid Glass UI.",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": [
-    "browser-based",
-    "image",
-    "image-optimizer",
-    "imagecompress",
-    "imagecompression",
-    "imagecompressor",
-    "imageresizer",
-    "jpg",
-    "liquid-glass",
-    "imageformatconverter"
-   ]
-  },
-  {
-   "name": "rustyfiles",
-   "url": "https://github.com/k4hav/rustyfiles",
-   "text": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-   "fork": true,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
   }
  ],
  "all": [
@@ -261,6 +226,15 @@
    "fork": true,
    "stars": 2,
    "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "kev",
+   "url": "https://github.com/k4hav/kev",
+   "text": "A lightweight, fast, privacy-focused cross-platform browser built with Rust, designed for minimal RAM usage, built-in ad blocking, and offline browsing.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
    "topics": []
   },
   {
